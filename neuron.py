@@ -22,3 +22,4 @@ model = MLPClassifier(max_iter=1000)
 model.fit(X, y)
 
 print(model.predict([[1, 0]]))
+
